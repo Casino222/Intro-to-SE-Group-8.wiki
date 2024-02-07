@@ -1,8 +1,8 @@
-Buyer User-Stories
+# Buyer User-Stories
 
-User Story ID: #BUS01
-Title: User Authentication 
-Details: As a user, I would like to be able to register, log-in, and log-out as a buyer to access buyer functionalities.
+## User Story ID: #BUS01
+## Title: User Authentication 
+## Details: As a user, I would like to be able to register, log-in, and log-out as a buyer to access buyer functionalities.
 
 User Story ID: #BUS02
 Title: Buyer Product Search and Product Comparison
