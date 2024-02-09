@@ -1,0 +1,3 @@
+Time Spent in Meeting: 20 Minutes
+
+Matt created a Trello Dashboard and invited all members. Matt created and assigned pull requests for the Use Case Diagrams, Class Diagram, Activity Functional Diagrams, Sequence Diagrams, and Activity/Swimlane Diagrams to each group member. His goal is to have most of the diagrams complete prior to next meeting. Matt will work on the Use Case Diagrams for the buyer, Andrei will work on the Use Case Diagrams for the admin, and Guled and Jerry will work on the Use Case Diagrams for the seller. This same assigning is applied to the other diagrams. Andrei will also work on the Class Diagram for the system.
