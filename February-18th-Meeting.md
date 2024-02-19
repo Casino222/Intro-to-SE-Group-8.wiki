@@ -1,0 +1,3 @@
+Time Spent on Meeting: 10 Minutes
+
+Matt is continuing to work on the Sequence diagrams and will assign the Architecture diagram and Component diagrams. Andrei has completed the Use Case diagram for the Admin and the Activity Functional diagrams for the Admin and is working on the Class, Swimlane, and Sequence diagrams. Guled and Jerry are have completed the Use Case diagram for the Seller and are working on the Activity Functional diagrams for the Seller as well as the other diagrams. 
