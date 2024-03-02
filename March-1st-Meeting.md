@@ -1,0 +1,3 @@
+Time Spent in Meeting: 12 Minutes
+
+Matt created pull requests dividing the Test Plan Document amongst the team. Matt will work on the Introduction section, Andrei will work on the Test Methodology section, Jerry will work on the Test Deliverables section, and Guled will work on the Resource & Environment Needs and Terms/Acronyms sections. Prior to the meeting Matt had also separated the work relating to implementing requirements. Matt will implement 3 requirements for the Buyer, Andrei for the Admin, and Jerry and Guled for the Seller. The team as a group will work on creating a GUI for the system. So far the only thing that has been worked on is the Test Plan Document which is hoped to be completed soon. 
