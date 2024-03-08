@@ -1,0 +1,3 @@
+Time Spent in Meeting: 10 Minutes
+
+Last week the team completed the Test Plan Document. Now, the team is collectively working on the GUI for the system as well as the Implementations. Matt will work with HTML, Andrei will work with CSS, and Guled and Jerry will work with JavaScript. For the Implementations, Matt will work with the Buyer, Andrei the Admin, and Guled and Jerry the Seller. These same role assignments applies to the Test Cases as well. 
