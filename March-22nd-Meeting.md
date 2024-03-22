@@ -1,0 +1,3 @@
+Time Spent in Meeting: 12 Minutes
+
+The team is working on the Implementations and the Test Cases as well as the GUI for the system. So far, one implementation and its five test cases have been coded for each user class. Matt is working on the Buyer, Andrei the Admin, Jerry the Seller, and Guled the GUI. The implementations will be done by this weekend, and the team will then work collaboratively on the GUI. 
